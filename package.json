@@ -16,7 +16,10 @@
     "db:migrate": "npm run db:migrate:with-env -w database",
     "db:migrate:deploy": "npm run db:migrate:deploy:with-env -w database",
     "build:railway": "npm run db:generate && npm run build --workspace=database && npm run build --workspace=api",
-    "deploy:railway": "npm run db:migrate:deploy:with-baseline --workspace=database && npm run start --workspace=api"
+    "deploy:railway": "npm run db:migrate:deploy:with-baseline --workspace=database && npm run start --workspace=api",
+    "start": "npm run deploy:railway",
+    "build:web": "npm run build --workspace=shared && npm run build --workspace=apps/web",
+    "start:web": "npm run start --workspace=apps/web"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
