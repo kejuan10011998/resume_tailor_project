@@ -1,0 +1,52 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rt-doc" x1="32" y1="32" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#22C1C3"/>
+    </linearGradient>
+    <linearGradient id="rt-shield" x1="96" y1="112" x2="208" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22C1C3"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+    <filter id="rt-shadow" x="24" y="24" width="208" height="216" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#rt-shadow)">
+    <!-- Document base -->
+    <path
+      d="M64 32C55.1634 32 48 39.1634 48 48V192C48 205.255 58.7452 216 72 216H136L192 160V48C192 39.1634 184.837 32 176 32H64Z"
+      fill="url(#rt-doc)"/>
+
+    <!-- Folded corner -->
+    <path
+      d="M192 96L144 48V88C144 92.4183 147.582 96 152 96H192Z"
+      fill="#60A5FA" fill-opacity="0.9"/>
+
+    <!-- Document lines -->
+    <rect x="70" y="68" width="64" height="8" rx="4" fill="white" fill-opacity="0.65"/>
+    <rect x="70" y="88" width="52" height="8" rx="4" fill="white" fill-opacity="0.5"/>
+    <rect x="70" y="108" width="44" height="8" rx="4" fill="white" fill-opacity="0.4"/>
+
+    <!-- Shield -->
+    <path
+      d="M120 108L88 120V156C88 169.295 95.8704 181.553 108.016 187.299L120 192L131.984 187.299C144.13 181.553 152 169.295 152 156V120L120 108Z"
+      fill="url(#rt-shield)"/>
+
+    <!-- Shield border -->
+    <path
+      d="M120 116.667L94.6667 126.222V156C94.6667 166.314 100.662 175.781 110.016 180.12L120 184L129.984 180.12C139.338 175.781 145.333 166.314 145.333 156V126.222L120 116.667Z"
+      stroke="white" stroke-width="4" fill="none"/>
+
+    <!-- Checkmark -->
+    <path
+      d="M112.5 150L120 157.5L135 142.5"
+      stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Sparkles -->
+    <path d="M188 76L192 84L200 88L192 92L188 100L184 92L176 88L184 84L188 76Z" fill="#E5F0FF"/>
+    <path d="M176 64L178 68L182 70L178 72L176 76L174 72L170 70L174 68L176 64Z" fill="#BFDBFE"/>
+  </g>
+</svg>
+

@@ -1,0 +1,29 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: resumetailor-postgres
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: resumetailor
+    ports:
+      - "5432:5432"
+    volumes:
+      - resumetailor_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d resumetailor"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    container_name: resumetailor-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - resumetailor_redisdata:/data
+
+volumes:
+  resumetailor_pgdata:
+  resumetailor_redisdata:

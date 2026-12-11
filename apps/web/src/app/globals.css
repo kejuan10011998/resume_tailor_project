@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens — premium SaaS shell */
+:root {
+  --surface-page: 248 250 252; /* slate-50 */
+  --surface-card: 255 255 255;
+  --border-subtle: 226 232 240;
+  --accent: 79 70 229; /* indigo-600 */
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-[rgb(var(--surface-page))] text-slate-900 antialiased;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'ss01';
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Data tables — readable density */
+@layer components {
+  /* TipTap root: show multiple consecutive spaces while editing (matches preview pre-wrap) */
+  .resume-rich-text-editor.ProseMirror {
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Restore list bullets/numbers (Tailwind preflight sets list-style: none) */
+  .resume-rich-text-editor.ProseMirror ul,
+  .resume-preview-html ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin: 0.15rem 0;
+  }
+  .resume-rich-text-editor.ProseMirror ol,
+  .resume-preview-html ol {
+    list-style-type: decimal;
+    padding-left: 1.25rem;
+    margin: 0.15rem 0;
+  }
+  .resume-rich-text-editor.ProseMirror li,
+  .resume-preview-html li {
+    display: list-item;
+    margin: 0;
+    padding: 0;
+    /* Match body line-height — avoid a blank line between bullets */
+    line-height: inherit;
+  }
+  .resume-rich-text-editor.ProseMirror li + li,
+  .resume-preview-html li + li {
+    margin-top: 0.15em;
+  }
+  .resume-rich-text-editor.ProseMirror li > p,
+  .resume-preview-html li > p {
+    margin: 0;
+    line-height: inherit;
+  }
+
+  .saas-table-wrap {
+    @apply overflow-x-auto rounded-xl border border-slate-100;
+  }
+  .saas-table {
+    @apply w-full border-collapse text-sm;
+  }
+  .saas-table thead {
+    @apply bg-slate-50/90 text-left;
+  }
+  .saas-table th {
+    @apply whitespace-nowrap px-4 py-3 text-2xs font-semibold uppercase tracking-wider text-slate-500;
+  }
+  .saas-table tbody tr {
+    @apply border-t border-slate-100 transition-colors hover:bg-slate-50/80;
+  }
+  .saas-table td {
+    @apply px-4 py-3 text-slate-700;
+  }
+}

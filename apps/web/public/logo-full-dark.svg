@@ -1,0 +1,64 @@
+<svg width="640" height="160" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="160" rx="24" fill="#020617"/>
+
+  <g transform="translate(32,16)">
+    <defs>
+      <linearGradient id="rt-full-doc" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#2563EB"/>
+        <stop offset="1" stop-color="#22C1C3"/>
+      </linearGradient>
+      <linearGradient id="rt-full-shield" x1="72" y1="64" x2="176" y2="176" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#22C1C3"/>
+        <stop offset="1" stop-color="#A3E635"/>
+      </linearGradient>
+      <filter id="rt-full-shadow" x="-8" y="-8" width="208" height="208" color-interpolation-filters="sRGB">
+        <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.35"/>
+      </filter>
+    </defs>
+
+    <g filter="url(#rt-full-shadow)">
+      <!-- Document -->
+      <path
+        d="M32 8C22.0589 8 14 16.0589 14 26V142C14 155.255 24.7452 166 38 166H126L190 102V26C190 16.0589 181.941 8 172 8H32Z"
+        fill="url(#rt-full-doc)"/>
+
+      <!-- Folded corner -->
+      <path
+        d="M190 78L140 28V68C140 72.4183 143.582 76 148 76H190Z"
+        fill="#60A5FA" fill-opacity="0.9"/>
+
+      <!-- Document lines -->
+      <rect x="42" y="40" width="80" height="9" rx="4.5" fill="white" fill-opacity="0.7"/>
+      <rect x="42" y="58" width="64" height="8" rx="4" fill="white" fill-opacity="0.55"/>
+      <rect x="42" y="76" width="56" height="8" rx="4" fill="white" fill-opacity="0.45"/>
+
+      <!-- Shield -->
+      <path
+        d="M124 76L88 90V132C88 145.295 95.8704 157.553 108.016 163.299L124 170L139.984 163.299C152.13 157.553 160 145.295 160 132V90L124 76Z"
+        fill="url(#rt-full-shield)"/>
+
+      <path
+        d="M124 83.667L94.6667 95.222V132C94.6667 142.314 100.662 151.781 110.016 156.12L124 162L137.984 156.12C147.338 151.781 153.333 142.314 153.333 132V95.222L124 83.667Z"
+        stroke="white" stroke-width="4" fill="none"/>
+
+      <path
+        d="M114 126L123 135L140 118"
+        stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Sparkles -->
+      <path d="M188 64L194 76L206 82L194 88L188 100L182 88L170 82L182 76L188 64Z" fill="#E5F0FF"/>
+      <path d="M172 52L175 58L181 61L175 64L172 70L169 64L163 61L169 58L172 52Z" fill="#BFDBFE"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(240,64)">
+    <text x="0" y="28" fill="#E5E7EB" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="30" font-weight="600" letter-spacing="0.02em">
+      AICraftRP
+    </text>
+    <text x="198" y="28" fill="#3B82F6" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="30" font-weight="600" letter-spacing="0.02em">
+      Resume
+    </text>
+  </g>
+</svg>
+

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c2f"/>
+    </linearGradient>
+    <linearGradient id="paper2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1526"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="420" fill="none"/>
+
+  <!-- back sheet -->
+  <g filter="url(#shadow)" opacity="0.85">
+    <g transform="translate(420 90) rotate(12)">
+      <rect x="0" y="0" width="220" height="290" rx="18" fill="#ffffff" opacity="0.95"/>
+      <rect x="18" y="24" width="140" height="10" rx="5" fill="#0f172a" opacity="0.9"/>
+      <rect x="18" y="46" width="95" height="8" rx="4" fill="#64748b" opacity="0.8"/>
+      <rect x="18" y="84" width="184" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="18" y="102" width="168" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="18" y="120" width="176" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="18" y="156" width="110" height="10" rx="5" fill="#a78bfa" opacity="0.85"/>
+      <rect x="18" y="178" width="184" height="8" rx="4" fill="#94a3b8" opacity="0.55"/>
+      <rect x="18" y="196" width="156" height="8" rx="4" fill="#94a3b8" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- front sheet -->
+  <g filter="url(#shadow)">
+    <g transform="translate(340 60) rotate(-10)">
+      <rect x="0" y="0" width="240" height="310" rx="18" fill="url(#paper)"/>
+      <rect x="22" y="24" width="160" height="10" rx="5" fill="url(#accent)"/>
+      <rect x="22" y="46" width="110" height="8" rx="4" fill="#334155" opacity="0.95"/>
+      <rect x="22" y="84" width="196" height="10" rx="5" fill="#e2e8f0" opacity="0.9"/>
+      <rect x="22" y="104" width="170" height="8" rx="4" fill="#cbd5e1" opacity="0.8"/>
+      <rect x="22" y="122" width="188" height="8" rx="4" fill="#cbd5e1" opacity="0.8"/>
+      <rect x="22" y="162" width="120" height="10" rx="5" fill="#93c5fd" opacity="0.9"/>
+      <rect x="22" y="184" width="196" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="22" y="202" width="180" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="22" y="220" width="160" height="8" rx="4" fill="#94a3b8" opacity="0.65"/>
+      <rect x="190" y="24" width="28" height="28" rx="10" fill="#22c55e" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- third sheet -->
+  <g filter="url(#shadow)" opacity="0.9">
+    <g transform="translate(520 120) rotate(18)">
+      <rect x="0" y="0" width="210" height="270" rx="18" fill="url(#paper2)"/>
+      <rect x="18" y="22" width="130" height="10" rx="5" fill="#f472b6" opacity="0.85"/>
+      <rect x="18" y="44" width="96" height="8" rx="4" fill="#475569" opacity="0.9"/>
+      <rect x="18" y="84" width="174" height="8" rx="4" fill="#cbd5e1" opacity="0.6"/>
+      <rect x="18" y="102" width="160" height="8" rx="4" fill="#cbd5e1" opacity="0.6"/>
+      <rect x="18" y="120" width="168" height="8" rx="4" fill="#cbd5e1" opacity="0.6"/>
+    </g>
+  </g>
+</svg>
